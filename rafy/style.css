@@ -1,0 +1,254 @@
+/* Reset default */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Base Styles */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+}
+
+/* Animations */
+@keyframes bgFade {
+    0% {
+        background-image: url("lapangan.jpg");
+    }
+    20%, 45% {
+        background-image: url("ruangkelas.jpg");
+    }
+    25%, 70%, 100% {
+        background-image: url("kantin.jpg");
+    }
+    50% {
+        background-image: url("ruangkelas.jpg");
+    }
+    75% {
+        background-image: url("lapangan.jpg");
+    }
+    95% {
+        background-image: url("ruangkelas.jpg");
+    }
+}
+
+.header {
+    height: 100vh;
+    background-image: url("kantin.jpg");
+    background-repeat: no-repeat;
+    padding: 100px;
+    background-size: cover;
+    text-align: center;
+    animation: bgFade 20s linear infinite;
+    padding: 100px;
+}
+
+.header a {
+ background-color: #1898ca;
+ color:rgb(167, 163, 163);
+ text-decoration: none;
+ padding: 10px 20 px;
+ box-shadow: 0 5px;
+ border-radius: 10px;
+}
+
+.header p {
+    margin-bottom: 2%;
+}
+
+/* Header & Footer */
+header, footer {
+    background-color: #395580;
+    color: white;
+    text-align: center;
+}
+
+header {
+    padding: 10px 0;
+}
+
+footer {
+    padding: 15px 0;
+    margin-top: 30px;
+}
+
+.container {
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    height: 50px;
+    margin-right: 15px;
+}
+
+.logo h1 {
+    font-size: 1.5em;
+}
+
+/* Navigation */
+navbar {
+    flex-shrink: 0;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.menu li {
+    position: relative;
+}
+
+.menu a {
+    display: block;
+    padding: 10px 15px;
+    color: white;
+    text-decoration: none;
+    transition: background 0.3s;
+    white-space: nowrap;
+}
+
+.menu a:hover {
+    background-color: #145a8a;
+}
+
+/* Dropdown */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #1b4f72;
+    top: 100%;
+    min-width: 180px;
+    z-index: 1;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.dropdown-content li a {
+    padding: 10px 15px;
+    color: white;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* Main Content */
+main {
+    height: 2000px;
+}
+.latar{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: #395580;
+    padding: 3%;
+}
+
+.latar img{
+    margin-left: 20px;
+    width: 50%;
+    height: 10%;
+    box-shadow: 0px 4px 8px;
+
+}
+.isilatarbelakang{
+    text-align: center;
+    color:white;
+
+}
+.latar h1{
+    display: inline-block;
+}
+
+.latar p{
+    margin-top: 20px;
+    text-align: justify;
+
+}
+
+main h2 {
+    color: #2e86de;
+    margin-bottom: 10px;
+}
+
+/* Sections */
+section {
+    margin-bottom: 40px;
+}
+
+/* Lists */
+ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    text-align: left;
+    display: inline-block;
+}
+
+
+.hamburger {
+    display:block;
+}
+
+/* Scroll-to-top button */
+#scrolltopBtn {
+    right: 30px;
+    bottom: 30px;
+    position: fixed;
+    padding: 30px;
+    font-size: large;
+    background-color: #2c6299;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    display: none;
+}
+
+@media (max-width:768px){
+
+.navbar .navbar{
+
+    
+position: absolute;
+    right: 5px;
+    top: 50px;
+    width:90%;
+    max-width: 500px;
+    padding:15px ;
+    border-radius:5px ;
+    background: blueviolet;
+    text-decoration: column;
+display:none;
+
+    }
+}
+.navbar .navbar.active {
+    display:flex;
+}
+
+.navbar .navbar >a,
+.navbar .navbar >dropdown >a{
+    display:blok;
+    width: 100%;
+    padding: 12%;
+    color:white;
+    text-decoration: none;
+    border-bottom: 1px blueviolet;
+    box-sizing:border-box;
+    
+}
